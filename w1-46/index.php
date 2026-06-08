@@ -6,7 +6,7 @@
     <title>Document</title>
 
 
-    
+
 </head>
 <body>
     
@@ -23,7 +23,10 @@
         <input type="submit" value="คำนวณ">
 
     </form>
+   
 
+
+    xcvsdfas
     <?php
         if( isset( $_GET["num"])) 
         {
