@@ -4,40 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-</head>
-<body>
-    
-    <?php
-        echo "<h1 style='color:red'>w1 - Warinthorn monta BIT.2/3 No.46</h1>";
-    ?>
 
-   <a href="index.php">index Loop</a>
-
-    <form action="">
-        <label for="">เลขแม่สูตรคูณ</label> <br>
-        <input type="number" name="num" id="">
-
-        <input type="submit" value="คำนวณ">
-
-    </form>
-
-    <?php
-        if( isset( $_GET["num"])) 
-        {
-            $num = $_GET["num"];
-
-            echo"<h2>สูตรคูณแม่" . $num . "</h2>";
-
-            $i = 1;
-            while ($i <= 12) {
-                // echo $i . "<br>";
-                echo $num . " x " . $i . " = " . $num * $i . "<br>";
-                $i++;
-            }
-        }
-    ?>
-
-<style>
+    <style>
     body{
         font-family: Comic Sans MS, Arial, sans-serif;
         background-color: #ffeef8;
@@ -105,6 +73,41 @@
         color: #ff69b4;
     }
 </style>
+
+</head>
+<body>
+    
+    <?php
+        echo "<h1 style='color:red'>w1 - Warinthorn monta BIT.2/3 No.46</h1>";
+    ?>
+
+   <a href="index.php">index Loop</a>
+
+    <form action="">
+        <label for="">เลขแม่สูตรคูณ</label> <br>
+        <input type="number" name="num" id="">
+
+        <input type="submit" value="คำนวณ">
+
+    </form>
+
+    <?php
+        if( isset( $_GET["num"])) 
+        {
+            $num = $_GET["num"];
+
+            echo"<h2>สูตรคูณแม่" . $num . "</h2>";
+
+            $i = 1;
+            while ($i <= 12) {
+                // echo $i . "<br>";
+                echo $num . " x " . $i . " = " . $num * $i . "<br>";
+                $i++;
+            }
+        }
+    ?>
+
+
 
 </body>
 </html>
